@@ -32,7 +32,8 @@ Mac and ZXP steps: https://shabd.io/guides/premiere-pro-caption-plugin-mac
 - Auto captions in After Effects: https://shabd.io/guides/after-effects-captions-plugin
 
 ## Free to try
-One video up to 1 minute free with no sign-up. Plans: https://shabd.io/pricing
+One video up to 1 minute free to try with no sign-up (browser studio; a free account downloads it).
+Every account gets 2 free minutes a month, on the website and in the extension. Plans: https://shabd.io/pricing
 
 ## Help
 Open an issue here, or write to support@shabd.io.
